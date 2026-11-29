@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>M Tehjo Nithya Shree </title>
+  <title>M Tehjo Nithya Shree | Embedded & Hardware Portfolio</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <style>
     :root {
@@ -81,6 +81,7 @@
 
     section {
       margin-top: 28px;
+      scroll-margin-top: 80px;
     }
 
     .card {
@@ -277,26 +278,29 @@
     .carousel-left { left: 4px; }
     .carousel-right { right: 4px; }
 
-    /* INTERNSHIPS */
-    .internship {
+    /* EXPERIENCE & INTERNSHIP ITEMS */
+    .role-item {
       background: #f0f8ff;
       padding: 16px;
       border-radius: 12px;
       margin-bottom: 14px;
       border: 1px solid rgba(0, 0, 0, 0.06);
-      cursor: pointer;
       transition: transform 0.2s;
     }
 
-    .internship:last-child {
+    .role-item:last-child {
       margin-bottom: 0;
     }
 
-    .internship:hover {
+    .role-item.clickable {
+      cursor: pointer;
+    }
+
+    .role-item.clickable:hover {
       transform: translateY(-2px);
     }
 
-    .internship-header {
+    .role-header {
       display: flex;
       align-items: center;
       gap: 12px;
@@ -309,20 +313,25 @@
       object-fit: contain;
     }
 
-    .internship h4 {
+    .role-item h4 {
       margin: 0;
     }
 
-    .internship-meta {
+    .role-meta {
       font-size: 13px;
       font-weight: 600;
       color: var(--muted);
-      margin: 0 0 6px;
+      margin: 0 0 8px;
     }
 
-    .internship p:last-child {
+    .role-bullets {
       margin: 0;
+      padding-left: 18px;
       font-size: 14px;
+    }
+
+    .role-bullets li {
+      margin-bottom: 4px;
     }
 
     /* ACHIEVEMENTS */
@@ -390,6 +399,7 @@
       <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#internships">Internships</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -403,7 +413,7 @@
       <div>
         <h1 class="name">M Tehjo Nithya Shree</h1>
         <p class="bio">
-          Electronics &amp; Communication Engineering graduate specializing in embedded firmware, RTOS, FPGA prototyping, and PCB design, with enterprise cybersecurity experience at KPMG India.
+          Electronics &amp; Communication Engineering graduate specializing in embedded firmware, RTOS, FPGA prototyping, and PCB design, complemented by enterprise cyber assurance experience at KPMG India.
         </p>
         <div class="buttons">
           <button class="btn primary" onclick="scrollToSection('projects')">View Projects</button>
@@ -431,13 +441,14 @@
   <section id="skills" class="card">
     <h3>Technical Skills</h3>
     <div class="skills">
-      <div class="chip"><i class="fas fa-microchip"></i> C / Embedded C</div>
+      <div class="chip"><i class="fas fa-microchip"></i> Embedded C</div>
       <div class="chip"><i class="fab fa-python"></i> Python</div>
       <div class="chip">Verilog</div>
       <div class="chip">STM32</div>
       <div class="chip">ESP32</div>
       <div class="chip">Arduino</div>
       <div class="chip">VxWorks RTOS</div>
+      <div class="chip">FreeRTOS</div>
       <div class="chip">Intel Quartus / ModelSim</div>
       <div class="chip">KiCAD (PCB Design)</div>
       <div class="chip">MATLAB</div>
@@ -483,10 +494,26 @@
     </div>
   </section>
 
+  <!-- EXPERIENCE -->
+  <section id="experience" class="card">
+    <h3>Experience</h3>
+
+    <div class="role-item">
+      <div class="role-header">
+        <img src="kpmg.png" alt="KPMG Logo" class="company-logo">
+        <h4>Analyst — Cyber Risks &amp; Controls</h4>
+      </div>
+      <p class="role-meta">KPMG India, Bengaluru • Sept 2026 – Present</p>
+      <ul class="role-bullets">
+        <li>Evaluated enterprise system architectures and security controls against <strong>HITRUST CSF</strong> and <strong>SOC</strong> frameworks, applying a <strong>secure-by-design</strong> mindset relevant to connected embedded devices and hardware-to-cloud telemetry.</li>
+        <li>Conducted technical control testing and configuration vulnerability assessments, translating security and compliance requirements into structured engineering remediation steps.</li>
+      </ul>
+    </div>
+  </section>
+
   <!-- INTERNSHIPS -->
   <section id="internships" class="card">
-    <h3>Experience &amp; Internships</h3>
-
+    <h3>Internships</h3>
     <div class="internship" onclick="window.open('https://drive.google.com/file/d/19nL0lAzrgqOtVr7zQq_4PwyPZzLv1Mwz/view?usp=sharing', '_blank')">
       <div class="internship-header">
         <img src="drdo.png" alt="DRDO Logo" class="company-logo">
@@ -499,9 +526,9 @@
     <div class="internship" style="cursor: default;">
       <div class="internship-header">
         <img src="kpmg.png" alt="KPMG Logo" class="company-logo">
-        <h4>Cyber Assurance Intern — KPMG India</h4>
+        <h4>Cyber Assurance Intern / Analyst — KPMG India</h4>
       </div>
-      <p class="internship-meta">Bengaluru • Feb 2026 – Aug 2026</p>
+      <p class="internship-meta">Bengaluru • Feb 2026 – Present</p>
       <p>Evaluated enterprise infrastructure security controls against HITRUST CSF and SOC frameworks, building a secure-by-design systems mindset.</p>
     </div>
   </section>
@@ -526,7 +553,7 @@
   <section id="contact" class="card">
     <div class="contact-flex">
       <div>
-        <h3 style="margin-bottom: 6px;">Let's build reliable hardware &amp; embedded solutions!</h3>
+        <h3 style="margin-bottom: 6px;">Let's build reliable and secure hardware &amp; embedded solutions!</h3>
         <p style="margin: 0; color: var(--muted);">mtehjonithyashree@gmail.com • Bengaluru / Coimbatore, India</p>
       </div>
       <div class="buttons">
@@ -568,7 +595,7 @@
     if (currentIndex < 0) currentIndex = maxIndex;
     if (currentIndex > maxIndex) currentIndex = 0;
 
-    const cardWidth = cards[0].offsetWidth + 16; // card width + 16px gap
+    const cardWidth = cards[0].offsetWidth + 16;
     carousel.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
   }
 
